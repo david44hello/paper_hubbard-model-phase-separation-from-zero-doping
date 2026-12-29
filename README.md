@@ -1,9 +1,9 @@
 # Light Doping Splits the Hubbard Model into an Undoped Phase and a Hole-Rich Phase at Every Fixed Strong Repulsion U
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-24)  
+**Version:** `v2` (2026-12-29)  
 **Permanent record:** https://mathpreprints.org/RBSTR.BZKPD  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25599282  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25745051  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25599281
 
 ## Abstract
@@ -12,21 +12,23 @@ We consider the Hubbard model with nearest-neighbor hopping on the square and on
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean (checked with `lake comparator` and `nanoda 0.4.32`).
+Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean
 
-All four main results of the paper — Theorem 1.1 (`FromZero.linearity`), Corollary 1.2 (`FromZero.endpoints`), Theorem 1.3 (`FromZero.spatial_fractions`), and Theorem 7.1 (`FromZero.scaled_linearity`) — are proved unconditionally in [`lean/`](lean/README.md) in both dimensions d = 2 and d = 3, using only Lean's three standard axioms, with no external results assumed and no custom Lean axioms. Theorem numbers as in version 1 of the paper.
+The Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization proves all four headline results of version 2 (`Theorem 1.1`, `Corollary 1.2`, `Theorem 1.3`, and `Theorem 7.1`) for both the square lattice (`d = 2`) and the simple cubic lattice (`d = 3`) across `4` compared declarations (`FromZero.linearity`, `FromZero.endpoints`, `FromZero.spatial_fractions`, and `FromZero.scaled_linearity`) verified against `DopingChallenge.lean` with `lake comparator` and independently checked with `nanoda` (`0.4.32`). All four declarations are proved unconditionally using only Lean's three standard axioms, with no external literature hypotheses, no extra axioms, no external computer checks, no `native_decide`, and no steps of the paper's own deduction assumed. See [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) for exact statements and verification instructions.
 
-- **Claim map & guide:** [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`lean/README.md`](lean/README.md) (build and verification instructions).
-- **Blog and proof news:** https://mathpreprints.org/u/davegoel/lean/repo/paper_hubbard-model-phase-separation-from-zero-doping/
+Theorem numbers as in version 2 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_hubbard-model-phase-separation-from-zero-doping/
 
 ## Contents
 
-- `paper/hubbard_model_undoped_and_hole_rich_v1.pdf`: the paper (v1, 25 pages).
-- `paper/hubbard_model_undoped_and_hole_rich_v1.tex`: its LaTeX source.
-- `lean/`: Lean 4 formalization and verification files (see [`lean/README.md`](lean/README.md)).
-- `LICENSE`, `NOTICE`, `third_party/Apache-2.0.txt`: licensing and third-party attribution notices.
-- `timestamps/v1/`, `timestamps/lean_v1/`: cryptographic timestamp proofs for the paper and Lean files.
+- `paper/hubbard_model_undoped_and_hole_rich_v2.pdf`: the paper (v2, 25 pages).
+- `paper/hubbard_model_undoped_and_hole_rich_v2.tex`: its LaTeX source.
+- `lean/`: the Lean 4 formalization.
+- `third_party/`: required license texts for earlier or third-party material.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 

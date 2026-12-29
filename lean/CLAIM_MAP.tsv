@@ -1,0 +1,18 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1	Section 1	FromZero.linearity	PROVED	Exact linearity from zero on both lattices.	yes
+Corollary 1.2	Section 1	FromZero.endpoints	PROVED	Attainment, both limits and the two-dimensional formula.	yes
+Theorem 1.3	Section 1	FromZero.spatial_fractions	PROVED	Both fractions for one translation at some scale in [t,2t] for every sufficiently large t, including mixed states.	yes
+Lemma 2.1	Section 2	FromZero.finite_circuit	PROVED	Symmetric first round, strictly bounded support, per-site norm, symmetries and smooth charge.	no
+Lemma 3.1	Section 3	FromZero.Match.local_law	PROVED	Moves, both weighted bounds for the fibers of additions, the partition estimates, probability floor and conditional law.	no
+Lemma 3.2	Section 3	FromZero.Match.holes_in_chain	PROVED	Pointwise and discounted bounds for every allowed trajectory.	no
+Lemma 3.3	Section 3	FromZero.Match.change_law	PROVED	Both affinity estimates at the start and in a step. The two move bounds use the minimum of the two costs.	no
+Lemma 3.4	Section 3	FromZero.Match.insertion	PROVED	Both the initial and growth insertion estimates with the same uniform constant.	no
+Proposition 4.1	Section 4	FromZero.cleaning_law	PROVED	All three terms of the cleaning inequality. The extra price for changes in the doublon count is charged only to the tail.	no
+Corollary 4.2	Section 4	FromZero.Match.gain	PROVED	All parts, with a common coefficient of 1/5 for the two gains.	no
+Lemma 4.3	Section 4	FromZero.Match.change_of_count	PROVED	Variation under moves and additions, with the separate term for a moved hole.	no
+Lemma 5.1	Section 5	FromZero.Contours.contour_law	PROVED	All four estimates, including the sum of decaying profiles for every level and a monotone coefficient in the base width.	no
+Lemma 5.2	Section 5	FromZero.Record.product_price	PROVED	Price of a node at every level on the prescribed product grid with 0 < b ≤ 1/8 and 0 < c₅ ≤ 1. For the constructed circuit FromZero.Selected.uniform_price fixes both price coefficients before b and c₅. The arbitrary-grid form is open.	no
+Proposition 5.3	Section 5	FromZero.Contours.product_chain	PROVED	Both the localization and scalar seed estimates hold on the prescribed product grid with a common uniformly rapid rate. The stronger arbitrary-grid statement is open.	no
+Proposition 6.1	Section 6	FromZero.Selected.leaf_bounds	PROVED	For every sufficiently large requested base size, on the prescribed product grids for the constructed circuit at every compatible dyadically rounded width. The coefficient of a_k h depends only on d. The unrounded and arbitrary-grid forms remain open.	no
+Theorem 7.1	Section 7	FromZero.scaled_linearity	PROVED	Both normalizations in both dimensions.	yes
+Corollary 7.2	Section 7	FromZero.Selected.expected_costs	PROVED	Both cost bounds and the unpaid top block implication for the constructed circuit on the prescribed product grids with the rounding of Proposition 6.1. The labels use 0 < b ≤ b₀. For each ν > 0, FromZero.Selected.expected_for_density uses b = min(b₀,ν/8) and covers the full requested charge range.	no

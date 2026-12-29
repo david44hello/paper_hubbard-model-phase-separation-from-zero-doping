@@ -1,0 +1,17 @@
+{
+  "challenge_module": "DopingChallenge",
+  "solution_module": "DopingSolution",
+  "definition_names": [],
+  "enable_nanoda": true,
+  "theorem_names": [
+    "FromZero.linearity",
+    "FromZero.endpoints",
+    "FromZero.spatial_fractions",
+    "FromZero.scaled_linearity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

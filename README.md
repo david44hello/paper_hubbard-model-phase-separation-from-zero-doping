@@ -1,29 +1,29 @@
 # Light Doping Splits the Hubbard Model into an Undoped Phase and a Hole-Rich Phase at Every Fixed Strong Repulsion U
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (2026-12-29)  
+**Version:** `v3` (2026-12-31)  
 **Permanent record:** https://mathpreprints.org/RBSTR.BZKPD  
-**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25745051  
-**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25599281
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25838475  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25599281  
+**Hexagon Math:** https://hexagonmath.org/2612.11015
 
 ## Abstract
 
-We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. We prove that for every fixed large repulsion U the energy per site is exactly an affine function of the density of holes on an interval [0, δ_U] with δ_U > 0. So a lightly doped system separates into the undoped one and a phase that is rich in holes. For the t-J model this was proposed by Emery, Kivelson and Lin in 1990. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the length δ_U of the interval tends to a constant for large U, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. Let ν > 0, and let U be large depending on ν. In the ground states with a density of at most 1 - ν times the leading-order value of δ_U, nearly all large cubes, in the mean and for a suitable position of their grid, are nearly undoped, or have a density of at least 1 - ν times this value, on arbitrarily large scales. In a companion paper we proved that the energy is an affine function on an interval that begins at a small positive density, and it was open if the phase with few holes has any. The difficulty is that the undoped ground state contains empty sites too, in virtual pairs with doubly occupied sites, and that no local measurement that we know tells a real hole from a virtual one without a cost per volume. Here we define the real holes by a random matching of the doubly occupied sites with empty sites. The empty sites without a partner are the real holes, and their number is always the doping. The main new tool is an operator inequality for all states: the doubly occupied sites in a random neighborhood of the real holes cost the energy U/2 each, with an error that is proportional to the number of the real holes and not to the volume.
+Visscher argued in 1974 that the lightly doped Hubbard model on the simple cubic lattice at strong repulsion U separates into an undoped antiferromagnet and a hole-rich ferromagnet; Emery, Kivelson and Lin proposed a similar separation for the t-J model in 1990. For the pure Hubbard model with unit nearest-neighbor hopping on the square (d = 2) and simple cubic (d = 3) lattices, we prove that for every fixed large U the thermodynamic ground-state energy per site is exactly affine in the hole density on [0, δ_U] (δ_U > 0), with (U/4)^(d/(d+2)) δ_U → ρ_* as U → ∞, determined explicitly by the undoped spin-1/2 Heisenberg energy density. For every 0 < ν < 1 and U ≥ U_ν, in every ground state on a large even torus at density at most (1 - ν) ρ_* (4/U)^(d/(d+2)), on arbitrarily large scales for a suitable grid shift, the expected fraction of cubes that are nearly undoped or hole-rich approaches 1. A finite-range unitary circuit and random matching of doubly occupied and empty sites yield an operator inequality with error proportional to the real-hole count rather than the volume.
 
 ## Lean 4 Verification
 
-Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean
+The Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization proves all four headline results of version 3 (`Theorem 1.1`, `Corollary 1.2`, `Theorem 1.3`, and `Theorem 7.1`) for both the square lattice (`d = 2`) and the simple cubic lattice (`d = 3`) across `4` compared declarations (`FromZero.linearity`, `FromZero.endpoints`, `FromZero.spatial_fractions`, and `FromZero.scaled_linearity`) verified against `DopingChallenge.lean` with `lake comparator` and independently checked with `nanoda` (`0.4.32`). All four declarations are proved unconditionally using only Lean's three standard axioms, with no external literature hypotheses, no extra axioms, no external computer checks, no `native_decide`, and no steps of the paper's own deduction assumed. See [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) for exact statements and verification instructions.
 
-The Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization proves all four headline results of version 2 (`Theorem 1.1`, `Corollary 1.2`, `Theorem 1.3`, and `Theorem 7.1`) for both the square lattice (`d = 2`) and the simple cubic lattice (`d = 3`) across `4` compared declarations (`FromZero.linearity`, `FromZero.endpoints`, `FromZero.spatial_fractions`, and `FromZero.scaled_linearity`) verified against `DopingChallenge.lean` with `lake comparator` and independently checked with `nanoda` (`0.4.32`). All four declarations are proved unconditionally using only Lean's three standard axioms, with no external literature hypotheses, no extra axioms, no external computer checks, no `native_decide`, and no steps of the paper's own deduction assumed. See [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) for exact statements and verification instructions.
-
-Theorem numbers as in version 2 of the paper.
+Theorem numbers as in version 3 of the paper.
 
 Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_hubbard-model-phase-separation-from-zero-doping/
 
 ## Contents
 
-- `paper/hubbard_model_undoped_and_hole_rich_v2.pdf`: the paper (v2, 25 pages).
-- `paper/hubbard_model_undoped_and_hole_rich_v2.tex`: its LaTeX source.
+- `paper/hubbard_model_undoped_and_hole_rich_v3.pdf`: the paper (v3, 33 pages).
+- `paper/hubbard_model_undoped_and_hole_rich_v3.tex`: its LaTeX source.
+- `paper/fig1_energy_and_cubes.pdf, paper/fig2_random_matching.pdf`: the figures.
 - `lean/`: the Lean 4 formalization.
 - `third_party/`: required license texts for earlier or third-party material.
 - `SHA256SUMS`: checksums of the files.
